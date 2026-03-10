@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>My Portfolio | Website</title>
+</head>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("background.jpg");
+    background-size: cover;
+    background-position: whole;
+    height: 400px;
+    color: white;
+   
+}
+
+   
+/* Navbar */
+nav{
+    background:#222;
+    color:red;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    color: red;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    color:black;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    background:url('pic2.jpg');
+    color:black;
+    display:flex;
+    justify-content:left;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero span{
+    color:green;
+}
+
+.btn{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    background:white;
+    color:#2196f3;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#222;
+    color:black;
+}
+
+/* Sections */
+section{
+    padding:60px 80px;
+    text-align:center;
+}
+
+section h2{
+    margin-bottom:20px;
+    color:blue;
+}
+
+/* Skills */
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.skill-box{
+    background:#f4f4f4;
+    padding:20px;
+    width:200px;
+    border-radius:10px;
+}
+
+/* Projects */
+.projects{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.project-card{
+    background:#eee;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:scale(1.05);
+}
+
+/* Contact */
+.contact{
+    background:#f4f4f4;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    section{
+        padding:40px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>My Portfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Hobbies</a></li>
+        <li><a href="#projects">Daily Activities</a></li>
+        <li><a href="#contact">Personal Info</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+	<img src="download.jpg" width=200 height=200 >
+        <h1>Hello, I'm <span>Angela Niog</span></h1>
+    <p>Web Developer | Designer | Freelancer</p><br>
+<section id="Personal Info" class="contact">
+    <h2>Personal Information</h2>
+	<p>BirthDate: January 24, 2006</p>
+	<p>Age: 20 years old</p>
+	<p>Address: Brgy. Saring, Miagao, Iloilo</p>
+	<p>Contact Number: 09925733344</p>
+        <p>Email: angelaniog@email.com</p>
+</section>
+
+    </section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate web developer who builds responsive and modern websites using HTML and CSS. I love creating clean and user-friendly designs.</p>
+</section>
+
+<section id="hobbies">
+    <h2>My Hobbies</h2>
+<ul>
+	<li>Playing Softball</li>
+	<li>Playing Online Games</li>
+	<li>Cooking</li>
+	<li>Riding a Motorcycle</li>
+</ul>
+    </section>
+
+<section id="daily activities">
+    <h2>My Daily Activities</h2>
+<ul>
+	<li>Go to school</li>
+	<li>Learning new things</li>
+	<li>Bond with friends</li>
+	
+</ul>
+    </section>
+
+<footer>
+    <p>© 2026 Angela | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
